@@ -2,12 +2,17 @@
 
 # Peek-A-Boo! for iPhone
 
-Pick the photos and videos you want from an Instagram or X carousel without leaving the post. Tap **Share → Peek-A-Boo! → Select Media**, choose the previews, and confirm. The originals go to Photos. The preview tiles stay out of your library.
+Save photos and videos from Instagram and X to Photos. With this Apple shortcut, you can pick individual items from a carousel by tapping their previews. Only the originals you choose go into your library.
 
-**1.0 · Release candidate** &nbsp; · &nbsp; [User guide](GUIDE.md) &nbsp; · &nbsp; [คู่มือภาษาไทย](GUIDE.th.md) &nbsp; · &nbsp; [What’s new](CHANGELOG.md) &nbsp; · &nbsp; [Feedback](https://github.com/sepseven/Peek-A-Boo/issues)
+**[Get Peek-A-Boo! 1.0 on iCloud](https://www.icloud.com/shortcuts/97aa11a375d44ae787e8658bfd6c6d33)** · [View on RoutineHub](https://routinehub.co/shortcut/27375/) · [User guide](GUIDE.md) · [Release notes](https://github.com/sepseven/Peek-A-Boo/releases/tag/v1.0)
 
-> **Availability**
-> The 1.0 build is in private testing. Public downloads are pending review of redistribution rights for the X integration. This repository currently hosts documentation and support.
+## Start here
+
+1. Install [Scriptable](https://scriptable.app/). For X, also install [a-Shell mini](https://apps.apple.com/app/id1543537943) and open it once.
+2. Open the iCloud link on your iPhone, review the actions in Shortcuts and tap **Add Shortcut**.
+3. Share a post from Instagram or X. Choose **Peek-A-Boo! → Select Media** for a carousel, tap the previews you want and confirm. Find your downloads in **Photos → Recently Saved**.
+
+If the app only offers **Copy Link**, copy it and run **Peek-A-Boo! → Download from Clipboard** in Shortcuts.
 
 ## What can I save?
 
@@ -18,14 +23,9 @@ Pick the photos and videos you want from an Instagram or X carousel without leav
 | Instagram Stories | Browse, copy the Story URL, close the browser with **×**, and confirm. |
 | X videos | Keep the original post date without saving an extra thumbnail. |
 
-## Getting started
+Use only media you have permission to save. See [Social Accounts](GUIDE.md#social-accounts) for sign-in help and [Privacy and permissions](GUIDE.md#privacy-and-permissions) for details about clipboard access and temporary files.
 
-You’ll need Apple Shortcuts and [Scriptable](https://scriptable.app/). For X, install [a-Shell mini](https://apps.apple.com/app/id1543537943) and open it once.
-
-- **From the Share Sheet** — share a post directly. Regular downloads run in the background.
-- **From Shortcuts** — use a copied link, browse Stories, check **Social Accounts**, or open **Help & Feedback**.
-
-Use only media you have permission to save. Account access and media availability depend on each platform. [See permissions and troubleshooting](GUIDE.md#privacy-and-permissions).
+[What’s new in 1.0](CHANGELOG.md)
 
 ## Feedback and credits
 

@@ -1,13 +1,11 @@
 # Peek-A-Boo! 1.0 · User guide
 
-[Overview](README.md) · [ภาษาไทย](GUIDE.th.md)
-
-These instructions cover the 1.0 public edition under test. The personal edition has a different menu.
+[Overview](README.md) · [Get the shortcut](https://www.icloud.com/shortcuts/97aa11a375d44ae787e8658bfd6c6d33) · [RoutineHub](https://routinehub.co/shortcut/27375/)
 
 ## Setup
 
 1. Install Apple Shortcuts and [Scriptable](https://scriptable.app/). For X, install [a-Shell mini](https://apps.apple.com/app/id1543537943) and open it once so iOS creates its Documents folder.
-2. If you have the signed test file, open it in Files and review the actions before adding the shortcut. Keep your existing copy if you want both editions.
+2. On your iPhone, open [Peek-A-Boo! 1.0 on iCloud](https://www.icloud.com/shortcuts/97aa11a375d44ae787e8658bfd6c6d33). Review the actions and tap **Add Shortcut**. If you already have a copy, choose **Keep Both** to preserve it when prompted.
 3. Try a public post you own first. Review iOS prompts for Photos, network domains, Scriptable and, for X, a-Shell mini and its folder.
 
 ## Save a post or Reel

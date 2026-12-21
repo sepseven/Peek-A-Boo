@@ -1,10 +1,9 @@
 # Changes
 
-## 1.0 · Release candidate
+## [1.0](https://github.com/sepseven/Peek-A-Boo/releases/tag/v1.0) · December 20, 2026
 
 - Manage Instagram and X sessions from Social Accounts.
 - Open Help & Feedback for setup, GitHub Issues and original credits.
-
 - Share Instagram posts, Reels and X posts directly from their apps.
 - Choose individual photos and videos using image previews in Shortcuts. Cancel without saving.
 - Keep optional Reel covers and captions. Save X videos without extra preview files.
